@@ -1,0 +1,72 @@
+<html>
+<head>
+    <style>
+        body {
+            width: 800px;
+            margin: auto;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1 style="width: 100%;">Biểu mẫu khảo sát ITviec</h1>
+        <table style="width: 100%;">
+            <tr>
+                <td>
+                    <label for="fname">Họ tên</label><br>
+                    <input type="text" placeholder="Nhập tên của bạn">
+                </td>
+            </tr>
+             <tr>
+                <td>
+                    <label for="fname">Email</label><br>
+                    <input type="text" placeholder="Nhập email của bạn">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="fname">Tuổi</label><br>
+                    <input type="text" placeholder="Nhập tuổi">
+                </td>
+            </tr>
+                <td>
+                    <label for="idk">Hiện tại bạn đang là?</label><br>
+                    <select id="idk" name="idk">
+                    <option value="hssv">Học Sinh/Sinh viên</option>
+                    <option value="gv">Giảng viên</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="idk1">Bạn sẽ giới thiệu ITviec với bạn bè chứ?</label><br>
+                    <input type="radio" name="idk1" /> Có <br>
+                    <input type="radio" name="idk1" /> Không <br>
+                    <input type="radio" name="idk1" /> Không thể
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="idk2">Ngôn ngữ lập trình và Framework mà bạn đã biết? (có thể chọn nhiều đáp án)</label><br>
+                    <input type="checkbox" id="idk2" name="idk2" value="C">
+                    <label for="idk2">C</label><br>
+                    <input type="checkbox" id="idk2" name="idk2" value="C++">
+                    <label for="idk2">C++</label><br>
+                    <input type="checkbox" id="idk2" name="idk2" value="C#">
+                    <label for="idk2">C#</label>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="idk1">Bạn có câu hỏi gì với ITviec không?</label><br>
+                    <textarea name="message" rows="5" cols="37" placeholder="Enter your comment here"></textarea></td>
+            </tr>
+            <tr>
+                <td class="buttons">
+                    <input type="submit" value="Submit">
+                </td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>

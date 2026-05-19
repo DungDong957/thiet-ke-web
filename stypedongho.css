@@ -1,0 +1,76 @@
+body {
+    max-width: 1300px;
+    margin: auto;
+}
+
+.menu {
+    background-color: burlywood;
+    line-height: 40px;
+}
+
+.menu ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+     box-sizing: border-box;
+}
+
+.menu ul li {
+    width: 150px;
+    text-align: center;
+    text-transform:uppercase;
+    color: white;
+     margin: 5px;
+  
+}
+
+.menu ul li:hover {
+    color: red;
+    font-weight: bold;
+    background-color: blue;
+}
+
+.idk {
+    display: flex;
+    border: 1px solid green;
+}
+.idk .sp {
+    width: 25%;
+    border: 1px solid red;
+    text-align: center;
+    margin-right: 10px;
+    position: relative;
+}
+
+.idk .sp .gia{
+    position: absolute;
+    top: 10px;
+    left: -10px;
+    line-height: 30px;
+    width: 30px;
+    border: 1px solid red;
+    border-radius: 50%;
+    background-color: red;
+    color: white;
+}
+
+.idk .sp:last-child {
+    margin-right: 0px;
+}
+
+.idk .sp img{
+     height: 150px;
+     margin:10px;
+}
+
+.idk .sp .mota{
+     border-top: 1px solid red;
+}
+
+.idk .sp .mota button{
+     border: 1px solid red;
+     background-color: red;
+     padding: 5px;
+     color: white;
+     margin-bottom: 5px;
+}
