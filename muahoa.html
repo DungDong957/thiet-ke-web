@@ -1,0 +1,72 @@
+<html>
+<head>
+    <style>
+        body {
+            width: 800px;
+            margin: auto;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1 style="width: 100%;">ĐĂNG KÝ MUA HOA</h1>
+            <p style="color:Red;">Quý độc giả hãy điền đầy đủ thông tin theo yêu cầu đủ nhận sản phẩm hoa, cây cảnh yêu thích nhất</p>
+                <div>
+                    <label>Họ và tên:</label>
+                    <input type="text" style="width: 200px;">
+                </div>
+                <div>
+                    <label>Địa chỉ:</label>
+                    <input type="text" style="width: 300px;">
+                </div>
+                <div>
+                    <label>Điện thoại:</label>
+                    <input type="text" style="width: 180px;">
+                </div>
+                <div>
+                    <label>Email:</label>
+                    <input type="text" style="width: 190px;">
+                </div>
+                <div>
+                    <label>Loại hoa:</label>
+                    <select id="hoa" name="hoa">
+                        <option value="hoahong">Hoa hồng</option>
+                        <option value="hoamai">Hoa mai</option>
+                        <option value="hoacuc">Hoa cúc</option>
+                        <option value="hoacamthucau">Hoa cẩm thú cầu</option>
+                    </select>
+                    <label>Màu:</label>
+                        <select id="mau" name="mau">
+                            <option value="do">Đỏ</option>
+                            <option value="vang">Vàng</option>
+                            <option value="hong">Hồng</option>
+                            <option value="xanh">Xanh</option>
+                        </select>
+                </div>
+                <div>
+                    <label>Số lượng:</label>
+                    <input type="text" style="width: 200px;">
+                </div>
+                <div>
+                    <label>Đơn vị tính:</label>
+                    <input type="radio" name="donvitinh">Nhánh
+                    <input type="radio" name="donvitinh">Bó
+                    <input type="radio" name="donvitinh">Chậu
+                </div>
+                <div>
+                    <label>Đơn vị tính:</label>
+                    <input type="radio" name="thanhtoan">Tiền mặt
+                    <input type="radio" name="thanhtoan">Chuyển khoản
+                    <input type="radio" name="thanhtoan">Master card
+                </div>
+                <div>
+                    <label>Yêu cầu:</label><br>
+                    <textarea name="message" rows="5" cols="37"></textarea>
+                </div>
+                <div>
+                    <button type="submit">Đăng ký</button>
+                    <button type="reset">Nhập lại</button>
+                </div>
+    </div>
+</body>
+</html>
